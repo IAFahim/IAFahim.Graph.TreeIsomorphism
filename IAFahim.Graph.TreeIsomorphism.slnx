@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Graph.TreeIsomorphism/IAFahim.Graph.TreeIsomorphism.csproj" />
+  </Folder>
+  <Folder Name="/src/IAFahim.Graph.TreeIsomorphism/" />
+  <Folder Name="/src/IAFahim.Graph.TreeIsomorphism/src-deps/">
+    <Project Path="src/IAFahim.Graph.TreeIsomorphism/src-deps/IAFahim.Graph.TreeQueries/IAFahim.Graph.TreeQueries.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="src-deps/IAFahim.Graph.TreeQueries/IAFahim.Graph.TreeQueries.csproj" /></ItemGroup></Project>
